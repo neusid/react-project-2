@@ -21,6 +21,7 @@ export default function RootLayout() {
         />
 
         <Stack.Screen name="screen/home_page" options={{ title: 'Home Page', headerShown: true }} />
+        <Stack.Screen name="screen/product_details" options={{ title: 'produc_detail', headerShown: true }} />
       </Stack>
 
     </ThemeProvider>

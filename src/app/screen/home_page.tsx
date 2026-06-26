@@ -1,5 +1,6 @@
 import { ThemedText } from "@/components/themed-text";
 import { ThemedView } from "@/components/themed-view";
+import { router } from "expo-router";
 import { ScrollView, StyleSheet, TextInput, TouchableOpacity } from "react-native";
 import BannerImage from '../../../assets/expo.icon/Assets/banner-image.svg';
 import IconWrapper2 from "../../../assets/expo.icon/Assets/icon-wrapper-2.svg";
@@ -70,26 +71,28 @@ export default function HomePage() {
                         </ThemedView>
 
                         <ThemedView style={styles.FlashSaleRow}>
-                            <ThemedView style={styles.ProductCard}>
-                                <ThemedView style={styles.CardImageWrapper}>
-                                    <ImageCard width={116} height={100} />
-                                </ThemedView>
-                                <ThemedView style={styles.CardContent}>
-                                    <ThemedText style={styles.ProductTitle}>Australia beef terderloin</ThemedText>
-                                    <ThemedText style={styles.ProductWeight}>450-500gr /pack</ThemedText>
-                                </ThemedView>
-                                <ThemedView style={styles.CardFooter}>
-                                    <ThemedText style={styles.ProductPrice}>$40.00</ThemedText>
-                                    <ThemedView style={styles.AddButton}>
-                                        <ThemedText style={styles.AddButtonText}>+</ThemedText>
+                            <TouchableOpacity onPress={() => { router.push("/screen/product_details") }}>
+                                <ThemedView style={styles.ProductCard}>
+                                    <ThemedView style={styles.CardImageWrapper}>
+                                        <ImageCard width={116} height={100} />
+                                    </ThemedView>
+                                    <ThemedView style={styles.CardContent}>
+                                        <ThemedText style={styles.ProductTitle}>Australia beef terderloin</ThemedText>
+                                        <ThemedText style={styles.ProductWeight}>450-500gr /pack</ThemedText>
+                                    </ThemedView>
+                                    <ThemedView style={styles.CardFooter}>
+                                        <ThemedText style={styles.ProductPrice}>$40.00</ThemedText>
+                                        <ThemedView style={styles.AddButton}>
+                                            <ThemedText style={styles.AddButtonText}>+</ThemedText>
+                                        </ThemedView>
                                     </ThemedView>
                                 </ThemedView>
-                            </ThemedView>
+                            </TouchableOpacity>
 
                             <ThemedView style={styles.ProductCard}>
                                 <ThemedView style={styles.CardImageWrapper}>
                                     <ImageCard2 width={116} height={100} />
-                                </ThemedView>
+                                </ThemedView>?
                                 <ThemedView style={styles.CardContent}>
                                     <ThemedText style={styles.ProductTitle}>Australia beef terderloin</ThemedText>
                                     <ThemedText style={styles.ProductWeight}>450-500gr /pack</ThemedText>
